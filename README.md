@@ -16,6 +16,12 @@ Sistema web para registrar e acompanhar denúncias ambientais. O cidadão marca 
 
 `React` `Vite` `Django REST Framework` `PostgreSQL` `Leaflet`
 
+### [Tink](https://github.com/naurofilho/tink-releases/releases/latest)
+
+Programa para Windows que converte arquivos e baixa músicas e vídeos por link. Tem instalador próprio e se atualiza sozinho.
+
+`Electron`
+
 ### Controle Financeiro (código privado)
 
 Programa para Windows que organiza entradas, cartões, financiamentos e gastos de casa. Tem login por usuário, lançamentos criptografados com AES-256 e backup do banco.
