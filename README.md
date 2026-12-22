@@ -6,6 +6,8 @@ Desenvolvo aplicações web e desktop com React, Django, Electron e PostgreSQL.
 
 ### [EcoDenúncia](https://github.com/naurofilho/eco-denuncia-fullstack)
 
+**Trabalho de conclusão (TCC) da minha pós-graduação em desenvolvimento full stack.**
+
 Sistema web para registrar e acompanhar denúncias ambientais. O cidadão marca o local no mapa, envia fotos e acompanha o andamento por um número de protocolo. A equipe de fiscalização analisa tudo em um painel com mapa, busca e filtros.
 
 `React` `Vite` `Django REST Framework` `PostgreSQL` `Leaflet`
