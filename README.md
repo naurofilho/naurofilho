@@ -2,6 +2,8 @@
 
 Desenvolvo aplicações web e desktop com React, Django, Electron e PostgreSQL.
 
+**Contato:** [LinkedIn](https://www.linkedin.com/in/nauro-souza-93b802237)
+
 ## Projetos
 
 ### [EcoDenúncia](https://github.com/naurofilho/eco-denuncia-fullstack)
