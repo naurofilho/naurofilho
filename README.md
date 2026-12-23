@@ -16,7 +16,7 @@ Sistema web para registrar e acompanhar denúncias ambientais. O cidadão marca 
 
 `React` `Vite` `Django REST Framework` `PostgreSQL` `Leaflet`
 
-### [Tink](https://github.com/naurofilho/tink-releases/releases/latest)
+### [Tink](https://github.com/naurofilho/tink-releases)
 
 Programa para Windows que converte arquivos e baixa músicas e vídeos por link. Tem instalador próprio e se atualiza sozinho.
 
